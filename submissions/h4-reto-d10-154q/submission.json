@@ -1,0 +1,38 @@
+{
+ "schema_version": "0.1.0",
+ "challenge_id": "ft.block-synthesis",
+ "challenge_version": "0.18.0",
+ "track_id": "block-encoding",
+ "task_ids": [
+  "block-encoding.h4-chain-sto3g-8q-delta1e-2@0.18.0"
+ ],
+ "submission_id": "h4-reto-d10-154q",
+ "authors": [
+  "@Sasatds"
+ ],
+ "method": {
+  "name": "4-layer depth-10 Pauli-orbit block encoding with projected symmetry fusion and symmetric alias packing",
+  "tags": [
+   "pauli-lcu",
+   "qrom-lookup",
+   "symmetry-reduction",
+   "electron-number-shift"
+  ]
+ },
+ "artifact": {
+  "kind": "synthesis-circuit",
+  "path": "circuit.txt",
+  "sha256": "15e95239437bb1a7adfe9501f8337a1e55d3c2dadbdb9d4a7678540ca224e210"
+ },
+ "provenance": {
+  "source_repository": "unpublished",
+  "source_revision": "unpublished",
+  "agent_model": "GPT-6.3 Astra",
+  "agent_harness": "Codex, OpenAI API, Grok Bot"
+ },
+ "training_regime": "instance_specific",
+ "builds_on": [
+  "h4-chain-pauli-orbits"
+ ],
+ "notes": "notes/h4-reto-d10-154q.md"
+}
